@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block title %}About{% endblock %}
+
+{% block content %}
+<section class="content">
+  <div class="container-fluid">
+    <div class="card">
+      <div class="card-header bg-primary text-white">
+        <h3 class="card-title"><i class="fas fa-info-circle"></i> About This App</h3>
+      </div>
+      <div class="card-body">
+        <p>
+          <strong>My Admin App</strong> adalah contoh aplikasi web sederhana yang menggunakan
+          <b>Flask</b> sebagai backend framework dan <b>AdminLTE</b> sebagai template admin.
+        </p>
+        <p>
+          Aplikasi ini dibuat untuk mendemonstrasikan cara memisahkan <i>layout</i> utama (base.html)
+          dengan halaman-halaman konten seperti Dashboard dan About menggunakan sistem template Flask (Jinja2).
+        </p>
+        <p>
+          <i>Developed by:</i> <b>Ainur Rofiq</b><br>
+          <i>Year:</i> 2025<br>
+          <i>Framework:</i> Flask + AdminLTE + Bootstrap 5
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
